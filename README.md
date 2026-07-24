@@ -24,6 +24,15 @@ Abschließend noch ein Hinweis in eigener Sache: Ich bin lediglich ein autodidak
 
 ---
 
+**Update 24.07.2026:**
+
+* Das Vergleichen von Datei-Inhalten funktioniert nun auch bei großen Dateien (über 2GB). Bisher brach der Algorithmus in diesen Fällen mit einer Fehlermeldung ab. Dennoch wird darauf hingewiesen, dass Inhaltsvergleiche zeit- und rechenintensiv sind, und nur bei überschaubaren Datenmengen durchgeführt werden sollten.
+* Sämtliche Formulare öffnen nun zentriert zum Hauptfenster anstatt zentriert zum Bildschirm.
+* Spezielle Attribut-Flags werden nun ebenfalls mitkopiert. Bisher ließ die Kopie diese vermissen, da Windows Datei-Attribute wie "normal" nach dem Kopiervorgang standardmäßig nicht setzt.
+* Es wurde etwas Code-Kosmetik vorgenommen.
+
+---
+
 Folgende Dateien werden beim Installationsvorgang erstellt bzw. kopiert:
 
 Ini-Dateien:
